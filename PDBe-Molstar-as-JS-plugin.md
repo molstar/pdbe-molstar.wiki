@@ -57,7 +57,7 @@
 |17|landscape|`boolean`<br>Default `false`|Set landscape view. The controls will similar to the full-screen view|
 |18|loadCartoonsOnly|`boolean`<br>Default `false`|Load only cartoon coordinates from the Model server|
 |19|selectInteraction|`boolean`<br>Default `true`|Switch off the default selection interaction behaviour. This option is used while rendering the 'ligandView'|
-|20|pdbeLogo|`boolean`<br>Default `false`|Display PDBe entry link in top right corner of the canvas|
+|20|pdbeLink|`boolean`<br>Default `false`|Display PDBe entry link in top right corner of the canvas|
 |21|subscribeEvents|`boolean`<br>Default `true`|Subscribe to other PDB Web-components custom events|
 
 
