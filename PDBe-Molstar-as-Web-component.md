@@ -52,5 +52,5 @@
 |17|`landscape`|Set landscape view. The controls will similar to the full-screen view.<br>Example:<br>`<pdbe-molstar molecule-id="1cbs" landscape="true"></pdbe-molstar>`<br><br>**default - false|
 |18|`load-cartoons-only`|Load only cartoon coordinates from the Model server<br>Example:<br>`<pdbe-molstar molecule-id="1cbs" load-cartoons-only="true"></pdbe-molstar>`<br><br>**default - false|
 |19|`select-interaction`|Switch off the default selection interaction behaviour. This option is used while rendering the 'ligandView'<br>Example:<br>`<pdbe-molstar molecule-id="1cbs" select-interaction="false"></pdbe-molstar>`<br><br>**default - true|
-|20|`pdbe-logo`|Display PDBe entry link in top right corner of the canvas<br>Example:<br>`<pdbe-molstar molecule-id="1cbs" pdbe-logo="false"></pdbe-molstar>`<br><br>**default - true|
+|20|`pdbe-logo`|Display PDBe entry link in top right corner of the canvas<br>Example:<br>`<pdbe-molstar molecule-id="1cbs" pdbe-link="false"></pdbe-molstar>`<br><br>**default - true|
 |21|`subscribe-events`|Display PDBe entry link in top right corner of the canvas<br>Example:<br>`<pdbe-molstar molecule-id="1cbs" subscribe-events="false"></pdbe-molstar>`<br><br>**default - true|
