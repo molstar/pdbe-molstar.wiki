@@ -31,7 +31,7 @@
 **[Check here the example demonstrating all the steps](https://embed.plnkr.co/QHwyhrajvVr9tuPfkgzA/)**
 
 ### Web-component attributes
-|No.|Attribute|Description|
+|No.|Attribute|Details|
 |---|---|---|
 |01|molecule-id|Load PDB Data<br>Example:<br>`<pdbe-molstar molecule-id="1cbs"></pdbe-molstar>`|
 |02|`custom-data-url`<br>`custom-data-format`|Load Custom Data<br>Example:<br>`<pdbe-molstar custom-data-url="https://www.ebi.ac.uk/pdbe/coordinates/1cbs/cartoon" custom-data-format="pdb"></pdbe-molstar>`|
