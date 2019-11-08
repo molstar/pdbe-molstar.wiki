@@ -36,7 +36,7 @@
 **[Check here the example demonstrating all the steps](https://embed.plnkr.co/94cvLGMhuGhc6092OyiM/)**
 
 ### Plugin parameters (options)
-|No.|Option|Value|Description|
+|No.|Option|Value|Details|
 |---|---|---|---|
 |01|moleculeId|`string` <sup id="a1" name="a1">[__**__](#f1)</sup>|PDB ID - Example: '1cbs'|
 |02|customData|`json`<br>`{ url: string, format: string}`<sup id="a1">[__**__](#f1)</sup>|Load data from a specific data source<br> Example:  `{ url: 'https://www.ebi.ac.uk/pdbe/coordinates/1cbs/chains?entityId=1&asymId=A&encoding=bcif', format: 'cif'}` |
@@ -55,7 +55,7 @@
 |15|expanded|`boolean`<br>Default `false`|Display full-screen by default on load|
 |16|hideControls|`boolean`<br>Default `false`|Hide controls menu|
 |17|landscape|`boolean`<br>Default `false`|Set landscape view. The controls will similar to the full-screen view|
-|18|loadOnlyCartoons|`boolean`<br>Default `false`|Load only cartoon coordinates from the Model server|
+|18|loadCartoonsOnly|`boolean`<br>Default `false`|Load only cartoon coordinates from the Model server|
 |19|selectInteraction|`boolean`<br>Default `true`|Switch off the default selection interaction behaviour. This option is used while rendering the 'ligandView'|
 |20|pdbeLogo|`boolean`<br>Default `false`|Display PDBe entry link in top right corner of the canvas|
 |21|subscribeEvents|`boolean`<br>Default `true`|Subscribe to other PDB Web-components custom events|
