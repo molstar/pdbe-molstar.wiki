@@ -29,5 +29,5 @@ Check here the example to see how the helper function can be used with -
 |---|---|---|---|
 |1|highlight|`params`<br>Type: `json`<br>`{entity_id: string, struct_asym_id: string, start_residue_number: number, end_residue_number: number}[]`|Trigger highlight<br>Example:`Instance.interactivity.highlight([{entity_id: '1', struct_asym_id: 'A', start_residue_number: 10, end_residue_number: 15}])`|
 |2|clearHighlight|-|Clear highlight<br>Example:`Instance.interactivity.clearHighlight()`|
-|1|select|`params`<br>Type: `json`<br>`{entity_id: string, struct_asym_id: string, start_residue_number: number, end_residue_number: number}[]`|Trigger Selection<br>Example:`Instance.interactivity.select([{entity_id: '1', struct_asym_id: 'A', start_residue_number: 10, end_residue_number: 15}])`|
-|2|clearSelection|-|Clear selection<br>Example:`Instance.interactivity.clearSelection()`|
+|3|select|`params`<br>Type: `json`<br>`{entity_id: string, struct_asym_id: string, start_residue_number: number, end_residue_number: number}[]`|Trigger Selection<br>Example:`Instance.interactivity.select([{entity_id: '1', struct_asym_id: 'A', start_residue_number: 10, end_residue_number: 15}])`|
+|4|clearSelection|-|Clear selection<br>Example:`Instance.interactivity.clearSelection()`|
