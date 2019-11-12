@@ -3,7 +3,7 @@
 **PDBe implementation of [Mol* (/'mol-star/)](https://github.com/molstar/molstar) is available as a JS plugin and as a Web-compenent (custom HTML Element)**
 
 ## Setup
-Following is the detailed documentation with example links demonstrating the setup and use of both the implementations
+Refer links below for the detailed documentation with examples demonstrating the setup and use of both the implementations
 * [PDBe Molstar as JS plugin](https://github.com/PDBeurope/pdbe-molstar/wiki/PDBe-Molstar-as-JS-plugin)
 * [PDBe Molstar as Web component](https://github.com/PDBeurope/pdbe-molstar/wiki/PDBe-Molstar-as-Web-component)
 
