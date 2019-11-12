@@ -1,6 +1,6 @@
 ## Helper Methods
 
-**Helper functions are useful to programatically control the visualization.
+Helper functions are useful to programatically control the visualization.
 Check here the example to see how the helper function can be used with -
 * **[plugin implementation](https://embed.plnkr.co/wPqv77XyojXIOrpWokaz/)**
 * **[web-component implementation](https://embed.plnkr.co/nZnoreVvUI7wl2CJTxBZ/)**
