@@ -1,3 +1,5 @@
+# PDBe Molstar
+
 **PDBe implementation of [Mol* (/'mol-star/)](https://github.com/molstar/molstar) is available as a JS plugin and as a Web-compenent (custom HTML Element)**
 
 ## Setup
