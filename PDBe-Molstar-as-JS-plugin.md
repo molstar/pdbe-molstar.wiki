@@ -9,7 +9,14 @@
 
 ```html
 <!-- CSS -->
-<link rel="stylesheet" type="text/css" href="https://www.ebi.ac.uk/pdbe/pdb-component-library/v1.0/css/pdbe-molstar-plugin-0.0.1.css">
+<link rel="stylesheet" type="text/css" href="https://www.ebi.ac.uk/pdbe/pdb-component-library/v1.0/css/pdbe-molstar-0.0.1.css">
+
+<!-- For Light Theme include this css file instead of above -->
+<!--<link rel="stylesheet" type="text/css" href="https://www.ebi.ac.uk/pdbe/pdb-component-library/v1.0/css/pdbe-molstar-light-0.0.1.css">-->
+<!--
+Tip: Set `bgColor` option to white ({r:255,g:255,b:255}) for light theme
+-->
+
 
 <!-- JS -->
 <script type="text/javascript" src="https://www.ebi.ac.uk/pdbe/pdb-component-library/v1.0/js/pdbe-molstar-plugin-0.0.1.js"></script>
