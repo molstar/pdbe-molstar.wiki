@@ -17,16 +17,16 @@
 <script src="https://cdn.jsdelivr.net/npm/@webcomponents/webcomponentsjs/custom-elements-es5-adapter.js" charset="utf-8"></script>
 
 <!-- CSS -->
-<link rel="stylesheet" type="text/css" href="https://www.ebi.ac.uk/pdbe/pdb-component-library/v1.0/css/pdbe-molstar-0.0.1.css">
+<link rel="stylesheet" type="text/css" href="https://www.ebi.ac.uk/pdbe/pdb-component-library/css/pdbe-molstar-0.1.0.css">
 
 <!-- For Light Theme include this css file instead of above -->
-<!--<link rel="stylesheet" type="text/css" href="https://www.ebi.ac.uk/pdbe/pdb-component-library/v1.0/css/pdbe-molstar-light-0.0.1.css">-->
+<!--<link rel="stylesheet" type="text/css" href="https://www.ebi.ac.uk/pdbe/pdb-component-library/css/pdbe-molstar-light-0.1.0.css">-->
 <!--
 Tip: Set background color to white for light theme
 -->
 
 <!-- JS -->
-<script type="text/javascript" src="https://www.ebi.ac.uk/pdbe/pdb-component-library/v1.0/js/pdbe-molstar-component-0.0.1.js"></script>
+<script type="text/javascript" src="https://www.ebi.ac.uk/pdbe/pdb-component-library/js/pdbe-molstar-component-0.1.0.js"></script>
 ```
 *Until web components are natively supported by all browsers, it is necessary to use polyfills
 
