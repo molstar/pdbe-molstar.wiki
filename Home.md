@@ -4,12 +4,12 @@
 
 ## Setup
 Refer links below for the detailed documentation with examples demonstrating the setup and use of both the implementations
-* [PDBe Molstar as JS plugin](https://github.com/PDBeurope/pdbe-molstar/wiki/PDBe-Molstar-as-JS-plugin)
-* [PDBe Molstar as Web component](https://github.com/PDBeurope/pdbe-molstar/wiki/PDBe-Molstar-as-Web-component)
+* [PDBe Molstar as JS plugin](https://github.com/PDBeurope/pdbe-molstar/wiki/1.-PDBe-Molstar-as-JS-plugin)
+* [PDBe Molstar as Web component](https://github.com/PDBeurope/pdbe-molstar/wiki/2.-PDBe-Molstar-as-Web-component)
 
 ## Helper Methods
 There are bunch of Helper Methods (APIs) available to control the plugin functionality programatically.<br>
-Refer [Helper Methods documentation](https://github.com/PDBeurope/pdbe-molstar/wiki/Helper-Methods) for details and examples
+Refer [Helper Methods documentation](https://github.com/PDBeurope/pdbe-molstar/wiki/3.-Helper-Methods) for details and examples
 
 ## Working Example
 * [PDBe Molstar Plugin demo - Basic](https://embed.plnkr.co/94cvLGMhuGhc6092OyiM/)
