@@ -3,5 +3,5 @@
 - [PDBe Molstar as Web component](https://github.com/PDBeurope/pdbe-molstar/wiki/2.-PDBe-Molstar-as-Web-component)  
 - [Helper Methods](https://github.com/PDBeurope/pdbe-molstar/wiki/3.-Helper-Methods)  
   
-- # Previous versions
+- **Previous versions**
   - [v0.1.0](https://github.com/PDBeurope/pdbe-molstar/wiki/v0.1.0)
