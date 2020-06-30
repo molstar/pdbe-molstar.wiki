@@ -14,7 +14,7 @@ There are bunch of Helper Methods (APIs) available to control the plugin functio
 Refer [Helper Methods documentation](https://github.com/PDBeurope/pdbe-molstar/wiki/3.-Helper-Methods) for details and examples
 
 ## Working Example
-* [PDBe Molstar Plugin demo - Basic](https://embed.plnkr.co/94cvLGMhuGhc6092OyiM/)
-* [PDBe Molstar plugin demo - Helper functions](https://embed.plnkr.co/wPqv77XyojXIOrpWokaz/)
-* [PDBe Molstar web-component demo - Basic](https://embed.plnkr.co/QHwyhrajvVr9tuPfkgzA/)
-* [PDBe Molstar web-component demo - Helper functions](https://embed.plnkr.co/nZnoreVvUI7wl2CJTxBZ/)
+* [PDBe Molstar Plugin demo - Basic](https://embed.plnkr.co/plunk/094fAnyWsuQVtYja)
+* [PDBe Molstar plugin demo - Helper functions](https://embed.plnkr.co/plunk/afXaDJsKj9UutcTD)
+* [PDBe Molstar web-component demo - Basic](https://embed.plnkr.co/plunk/kKn7XBc8lZQ1GwKx)
+* [PDBe Molstar web-component demo - Helper functions](https://embed.plnkr.co/plunk/m3GxFYx9cBjIanBp)
