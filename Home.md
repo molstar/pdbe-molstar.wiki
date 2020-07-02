@@ -16,5 +16,5 @@ Please refer to the [Helper Methods documentation](https://github.com/PDBeurope/
 ## Working Example
 * [PDBe Molstar plugin demo - Basic](https://embed.plnkr.co/plunk/094fAnyWsuQVtYja)
 * [PDBe Molstar plugin demo - Helper functions](https://embed.plnkr.co/plunk/afXaDJsKj9UutcTD)
-* [PDBe Molstar web-component demo - Basic](https://embed.plnkr.co/plunk/kKn7XBc8lZQ1GwKx)
-* [PDBe Molstar web-component demo - Helper functions](https://embed.plnkr.co/plunk/m3GxFYx9cBjIanBp)
+* [PDBe Molstar web component demo - Basic](https://embed.plnkr.co/plunk/kKn7XBc8lZQ1GwKx)
+* [PDBe Molstar web component demo - Helper functions](https://embed.plnkr.co/plunk/m3GxFYx9cBjIanBp)
