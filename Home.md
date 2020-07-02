@@ -1,13 +1,13 @@
 # PDBe Molstar
 
-**The PDBe's implementation of [Mol* (/'mol-star/)](https://github.com/molstar/molstar) is available both as a JS plugin and as a Web-component (custom HTML Element)**
+**The PDBe's implementation of [Mol* (/'mol-star/)](https://github.com/molstar/molstar) is available both as a JS plugin and as a web component (custom HTML Element)**
 
 **_Links for previous version demos and documentation are available on the sidebar menu_**
 
 ## Setup
 Please refer to the links below for detailed documentation with examples demonstrating the setup and use of both the implementations
 * [PDBe Molstar as JS plugin](https://github.com/PDBeurope/pdbe-molstar/wiki/1.-PDBe-Molstar-as-JS-plugin)
-* [PDBe Molstar as Web-component](https://github.com/PDBeurope/pdbe-molstar/wiki/2.-PDBe-Molstar-as-Web-component)
+* [PDBe Molstar as web component](https://github.com/PDBeurope/pdbe-molstar/wiki/2.-PDBe-Molstar-as-Web-component)
 
 ## Helper Methods
 There are several Helper Methods (i.e. APIs) available to control the plugin functionality programmatically.<br>
