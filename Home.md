@@ -6,7 +6,7 @@
 
 ## Setup
 Please refer to the links below for detailed documentation with examples demonstrating the setup and use of both the implementations
-* [PDBe Molstar as JS plugin](https://github.com/PDBeurope/pdbe-molstar/wiki/1.-PDBe-Molstar-as-JS-plugin)
+* [PDBe Molstar as JS plugin](https://github.com/PDBeurope/pdbe-molstar/wiki/1.-PDBe-Molstar-as-JS-plugin) (recommended)
 * [PDBe Molstar as web component](https://github.com/PDBeurope/pdbe-molstar/wiki/2.-PDBe-Molstar-as-Web-component)
 
 ## Helper Methods
