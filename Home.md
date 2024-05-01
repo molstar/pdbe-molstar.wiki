@@ -5,15 +5,18 @@
 **_Links for previous version demos and documentation are available on the sidebar menu_**
 
 ## Setup
+
 Please refer to the links below for detailed documentation with examples demonstrating the setup and use of both the implementations
 * [PDBe Molstar as JS plugin](https://github.com/PDBeurope/pdbe-molstar/wiki/1.-PDBe-Molstar-as-JS-plugin) (recommended)
 * [PDBe Molstar as web component](https://github.com/PDBeurope/pdbe-molstar/wiki/2.-PDBe-Molstar-as-Web-component)
 
 ## Helper Methods
+
 There are several Helper Methods (i.e. APIs) available to control the plugin functionality programmatically.<br>
 Please refer to the [Helper Methods documentation](https://github.com/PDBeurope/pdbe-molstar/wiki/3.-Helper-Methods) for details and examples
 
 ## Working Example
+
 * [PDBe Molstar plugin demo - AlphaFold DB view](https://embed.plnkr.co/plunk/WlRx73uuGA9EJbpn)
 * [PDBe Molstar plugin demo - Basic](https://embed.plnkr.co/plunk/094fAnyWsuQVtYja)
 * [PDBe Molstar plugin demo - Helper functions](https://embed.plnkr.co/plunk/afXaDJsKj9UutcTD)
