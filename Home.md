@@ -19,8 +19,17 @@ Please refer to the [Helper Methods documentation](https://github.com/PDBeurope/
 
 Try out interactive editable examples on Plunker:
 
-* [PDBe Molstar plugin demo - Basic](https://embed.plnkr.co/plunk/eMPsfuW2msk9CKC3) <!--https://embed.plnkr.co/plunk/094fAnyWsuQVtYja-->
-* [PDBe Molstar plugin demo - AlphaFold DB view](https://embed.plnkr.co/plunk/JsL8TzofFtKq0ZV4) <!--https://embed.plnkr.co/plunk/WlRx73uuGA9EJbpn-->
-* [PDBe Molstar plugin demo - Helper functions](https://embed.plnkr.co/plunk/OTCogg3q4CL5G82B) <!--https://embed.plnkr.co/plunk/afXaDJsKj9UutcTD-->
-* [PDBe Molstar web component demo - Basic](https://embed.plnkr.co/plunk/kKn7XBc8lZQ1GwKx)
-* [PDBe Molstar web component demo - Helper functions](https://embed.plnkr.co/plunk/m3GxFYx9cBjIanBp)
+* [PDBe Molstar plugin demo - Basic](https://embed.plnkr.co/plunk/eMPsfuW2msk9CKC3)
+* [PDBe Molstar plugin demo - AlphaFold DB view](https://embed.plnkr.co/plunk/JsL8TzofFtKq0ZV4) 
+* [PDBe Molstar plugin demo - Helper functions](https://embed.plnkr.co/plunk/OTCogg3q4CL5G82B) 
+* [PDBe Molstar web component demo - Basic](https://embed.plnkr.co/plunk/gBAltFR2w7Zs5C00) 
+* [PDBe Molstar web component demo - Helper functions](https://embed.plnkr.co/plunk/MS0LmW4rSFN0Khq8) 
+
+<!--
+Old examples:
+https://embed.plnkr.co/plunk/094fAnyWsuQVtYja
+https://embed.plnkr.co/plunk/WlRx73uuGA9EJbpn
+https://embed.plnkr.co/plunk/afXaDJsKj9UutcTD
+https://embed.plnkr.co/plunk/kKn7XBc8lZQ1GwKx
+https://embed.plnkr.co/plunk/m3GxFYx9cBjIanBp
+-->
