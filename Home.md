@@ -21,9 +21,9 @@ Try out interactive editable examples on Plunker:
 
 * [PDBe Molstar plugin demo - Basic](https://embed.plnkr.co/plunk/eMPsfuW2msk9CKC3)
 * [PDBe Molstar plugin demo - AlphaFold DB view](https://embed.plnkr.co/plunk/JsL8TzofFtKq0ZV4) 
-* [PDBe Molstar plugin demo - Helper functions](https://embed.plnkr.co/plunk/OTCogg3q4CL5G82B) 
+* [PDBe Molstar plugin demo - Helper methods](https://embed.plnkr.co/plunk/OTCogg3q4CL5G82B) 
 * [PDBe Molstar web component demo - Basic](https://embed.plnkr.co/plunk/gBAltFR2w7Zs5C00) 
-* [PDBe Molstar web component demo - Helper functions](https://embed.plnkr.co/plunk/MS0LmW4rSFN0Khq8) 
+* [PDBe Molstar web component demo - Helper methods](https://embed.plnkr.co/plunk/MS0LmW4rSFN0Khq8) 
 
 <!--
 Old examples:
