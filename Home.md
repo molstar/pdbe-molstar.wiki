@@ -15,9 +15,11 @@ Please refer to the links below for detailed documentation with examples demonst
 There are several Helper Methods (i.e. APIs) available to control the plugin functionality programmatically.<br>
 Please refer to the [Helper Methods documentation](https://github.com/PDBeurope/pdbe-molstar/wiki/3.-Helper-Methods) for details and examples
 
-## Working Example
+## Working Examples
 
-* [PDBe Molstar plugin demo - Basic](https://embed.plnkr.co/plunk/094fAnyWsuQVtYja)
+Try out interactive editable examples on Plunker:
+
+* [PDBe Molstar plugin demo - Basic](https://embed.plnkr.co/plunk/eMPsfuW2msk9CKC3) <!--https://embed.plnkr.co/plunk/094fAnyWsuQVtYja-->
 * [PDBe Molstar plugin demo - AlphaFold DB view](https://embed.plnkr.co/plunk/WlRx73uuGA9EJbpn)
 * [PDBe Molstar plugin demo - Helper functions](https://embed.plnkr.co/plunk/afXaDJsKj9UutcTD)
 * [PDBe Molstar web component demo - Basic](https://embed.plnkr.co/plunk/kKn7XBc8lZQ1GwKx)
